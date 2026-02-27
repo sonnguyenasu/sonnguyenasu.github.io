@@ -1,0 +1,19 @@
+title: Dr. Nguyen | AI Security Research
+description: AI security researcher website showcasing papers, threat-analysis blog posts, and CV.
+prompt: soc@ai-security:~$
+command: ./run_ai_security_briefing.sh
+status: SECURITY OPS STATUS: MONITORING
+name: Dr. Son Nguyen
+summary: AI Security Researcher focused on robust LLMs, adversarial evaluation, model supply-chain risk, and trustworthy deployment.
+focusAreas:
+  - Secure AI Pipelines Design
+  - Secure Federated Systems
+  - Adversarial Attacks and Defenses
+mode: THREAT_MODELING
+email: snguye63@asu.edu
+scholar:
+  label: Scholar profile
+  url: "https://scholar.google.com/citations?user=NMOX72MAAAAJ&hl=en"
+github:
+  label: github.com/sonnguyenasu
+  url: "https://github.com/sonnguyenasu"

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Blog figure placeholder">
+  <rect width="640" height="360" fill="#03100f"/>
+  <rect x="60" y="70" width="520" height="220" rx="10" fill="none" stroke="#46ffbc"/>
+  <line x1="90" y1="120" x2="550" y2="120" stroke="#79c6a6" stroke-width="4"/>
+  <line x1="90" y1="165" x2="510" y2="165" stroke="#79c6a6" stroke-width="4"/>
+  <line x1="90" y1="210" x2="470" y2="210" stroke="#79c6a6" stroke-width="4"/>
+  <text x="60" y="45" fill="#00b8ff" font-family="JetBrains Mono, monospace" font-size="24">POST COVER // BLOG 01</text>
+</svg>

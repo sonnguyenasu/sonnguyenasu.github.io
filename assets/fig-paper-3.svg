@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Paper figure placeholder">
+  <rect width="640" height="360" fill="#02100d"/>
+  <circle cx="170" cy="180" r="85" fill="none" stroke="#46ffbc" stroke-width="3"/>
+  <circle cx="320" cy="180" r="85" fill="none" stroke="#79c6a6" stroke-width="3"/>
+  <circle cx="470" cy="180" r="85" fill="none" stroke="#00b8ff" stroke-width="3"/>
+  <path d="M170 95 L470 265 M170 265 L470 95" stroke="#46ffbc" stroke-opacity="0.4"/>
+  <text x="50" y="50" fill="#46ffbc" font-family="JetBrains Mono, monospace" font-size="24">SYSTEM FIGURE // PAPER 03</text>
+</svg>

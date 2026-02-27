@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Blog figure placeholder">
+  <rect width="640" height="360" fill="#03110f"/>
+  <polyline points="70,250 160,180 250,210 340,130 430,160 520,95" fill="none" stroke="#00b8ff" stroke-width="5"/>
+  <circle cx="160" cy="180" r="7" fill="#46ffbc"/>
+  <circle cx="250" cy="210" r="7" fill="#46ffbc"/>
+  <circle cx="340" cy="130" r="7" fill="#46ffbc"/>
+  <circle cx="430" cy="160" r="7" fill="#46ffbc"/>
+  <text x="60" y="50" fill="#46ffbc" font-family="JetBrains Mono, monospace" font-size="24">POST COVER // BLOG 02</text>
+</svg>

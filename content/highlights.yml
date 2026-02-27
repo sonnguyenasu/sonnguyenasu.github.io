@@ -1,0 +1,9 @@
+highlights:
+  - value: "9"
+    label: Security Publications
+  - value: "2"
+    label: Top-tier A* Venues (ACM CCS)
+  - value: "400x"
+    label: Speedup in Secure Causal Discovery
+  - value: "3.4x"
+    label: Runtime Improvement in Secure Aggregation

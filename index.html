@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dr. Nguyen | AI Security Research</title>
+    <meta
+      name="description"
+      content="AI security researcher website showcasing papers, threat-analysis blog posts, and CV."
+      id="meta-description"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="matrix-canvas" aria-hidden="true"></canvas>
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="prompt" id="prompt-line">soc@ai-security:~$</span>
+        <span class="typed" id="typed-line"></span>
+      </div>
+      <nav>
+        <a href="#papers">Papers</a>
+        <a href="#blog">Blog</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero panel">
+        <p class="status" id="hero-status">SECURITY OPS STATUS: MONITORING</p>
+        <h1 class="glitch" id="hero-name" data-text="Dr. Son Nguyen">Dr. Son Nguyen</h1>
+        <p id="hero-summary">
+          AI Security Researcher focused on robust LLMs, adversarial evaluation,
+          model supply-chain risk, and trustworthy deployment.
+        </p>
+        <div class="focus-chips" id="focus-chips"></div>
+        <div class="cta-group">
+          <a class="btn" href="#papers">View Security Papers</a>
+          <a class="btn btn-alt" href="#cv">Download CV</a>
+        </div>
+      </section>
+
+      <section class="panel terminal-strip" aria-label="Live terminal metrics">
+        <p><span class="meta-key">TIME</span> <span id="live-time">--:--:--</span></p>
+        <p><span class="meta-key">PAPERS</span> <span id="paper-count">0</span></p>
+        <p><span class="meta-key">POSTS</span> <span id="post-count">0</span></p>
+        <p><span class="meta-key">MODE</span> <span id="mode-label">THREAT_MODELING</span></p>
+      </section>
+
+      <section class="panel search-panel" aria-label="Search research content">
+        <label for="intel-search" class="meta-key">INTEL SEARCH</label>
+        <div class="search-wrap">
+          <input
+            id="intel-search"
+            type="search"
+            placeholder="Filter papers and posts by keyword (press / to focus)"
+            autocomplete="off"
+          />
+          <span class="kbd-hint">/</span>
+        </div>
+      </section>
+
+      <section id="impact" class="panel">
+        <h2>[ Research Impact Snapshot ]</h2>
+        <div id="impact-list" class="impact-grid">
+          <p class="small-note">Loading impact metrics...</p>
+        </div>
+      </section>
+
+      <section id="papers" class="panel">
+        <h2>[ Security Publications ]</h2>
+        <div id="papers-list">
+          <p class="small-note">Loading papers...</p>
+        </div>
+      </section>
+
+      <section id="blog" class="panel">
+        <h2>[ Threat Lab Notes ]</h2>
+        <div id="blog-list">
+          <p class="small-note">Loading posts...</p>
+        </div>
+      </section>
+
+      <section id="post-reader" class="panel reader hidden" aria-live="polite">
+        <div class="reader-head">
+          <h2>[ Incident Brief Viewer ]</h2>
+          <button id="close-post" class="btn btn-alt" type="button">Close</button>
+        </div>
+        <div id="post-content"></div>
+      </section>
+
+      <section id="cv" class="panel">
+        <h2>[ Curriculum Vitae ]</h2>
+        <p>
+          Download my full CV for publications, teaching, grants, talks, and
+          service history.
+        </p>
+        <a class="btn" href="cv.pdf" download>Download CV (PDF)</a>
+        <p class="small-note">
+          Replace <code>cv.pdf</code> in this folder with your latest CV file.
+        </p>
+      </section>
+
+      <section id="contact" class="panel">
+        <h2>[ Contact ]</h2>
+        <p>
+          Email: <a id="contact-email" href="mailto:son.nguyen@university.edu">son.nguyen@university.edu</a>
+          <button id="copy-email" class="btn btn-alt" type="button">Copy</button>
+        </p>
+        <p>Google Scholar: <a id="scholar-link" href="#">Scholar profile</a></p>
+        <p>GitHub: <a id="github-link" href="#">github.com/sonnguyen</a></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Son Nguyen // academic-terminal v1.0.0</p>
+    </footer>
+
+    <button id="chatbot-toggle" class="chatbot-toggle" type="button" aria-expanded="false">
+      Ask AI Security Bot
+    </button>
+
+    <section id="chatbot-panel" class="chatbot-panel hidden" aria-label="Local site chatbot">
+      <div class="chatbot-head">
+        <h3>AI Security Bot</h3>
+        <div class="chatbot-controls">
+          <button id="chatbot-load-model" class="btn btn-alt" type="button">Load Qwen 1.5B (q4)</button>
+          <button id="chatbot-close" class="btn btn-alt" type="button">Close</button>
+        </div>
+      </div>
+      <p id="chatbot-status" class="small-note">Mode: Retrieval-only (fast). Load model for generative answers.</p>
+      <div id="chatbot-messages" class="chatbot-messages"></div>
+      <form id="chatbot-form" class="chatbot-form">
+        <input id="chatbot-input" type="text" placeholder="Ask about papers, posts, CV, or contact..." autocomplete="off" />
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </section>
+
+    <button id="back-to-top" class="btn back-to-top hidden" type="button">↑ Top</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

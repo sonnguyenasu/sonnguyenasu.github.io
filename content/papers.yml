@@ -1,0 +1,72 @@
+papers:
+  - meta: 2025 · ACM CCS (CORE A*)
+    title: `PULSE: Parallel Private Set Union for Large-Scale Entities`
+    authors: J. Gao, S. Nguyen, M. Blanton, N. Trieu.
+    link: "#"
+    linkLabel: Read publication →
+    figure: assets/fig-paper-1.svg
+    alt: System figure for PULSE paper
+
+  - meta: 2025 · IEEE EuroS&P (CORE A)
+    title: `Mario: Multi-round Multiple-aggregator Secure Aggregation with Robustness`
+    authors: T. S. Nguyen, T. Lepoint, N. Trieu.
+    link: "#"
+    linkLabel: Read publication →
+    figure: assets/fig-paper-2.svg
+    alt: System figure for Mario paper
+
+  - meta: 2025 · PETs (CORE A)
+    title: Achieving Data Reconstruction Hardness in Multiparty Minimax Training
+    authors: T. S. Nguyen, Y. Ren, G. Nie, N. Trieu.
+    link: "#"
+    linkLabel: Read publication →
+    figure: assets/fig-paper-3.svg
+    alt: System figure for multiparty minimax training paper
+
+  - meta: 2024 · ACM CCS (CORE A*)
+    title: AITIA: Efficient Secure Computation of Bivariate Causal Discovery
+    authors: T. S. Nguyen, L. Wang, E. M. Kornaropoulos, N. Trieu.
+    link: "#"
+    linkLabel: Read publication →
+    figure: assets/fig-paper-1.svg
+    alt: System figure for AITIA paper
+
+  - meta: 2024 · PETs (CORE A)
+    title: Toward a Practical Multi-party Private Set Union
+    authors: J. Gao, T. S. Nguyen, N. Trieu.
+    link: "#"
+    linkLabel: Read publication →
+    figure: assets/fig-paper-2.svg
+    alt: System figure for practical multi-party private set union paper
+
+  - meta: Submitted · PETs 2026 (CORE A)
+    title: PrivateCalendar: Efficient and Secure Calendar Matching via Multiparty PSI over Small Universe
+    authors: T. S. Nguyen, MA M. Ahsan, J. Gao, N. Trieu.
+    link: "#"
+    linkLabel: Read publication →
+    figure: assets/fig-paper-3.svg
+    alt: System figure for PrivateCalendar paper
+
+  - meta: In preparation · PETs 2026 (CORE A)
+    title: Privacy Preserving DNA Sequence Alignment
+    authors: T. S. Nguyen, S. Forrest, K. Buetow, J. Gao, K. Leybar, S. Hofmeyr, N. Trieu.
+    link: "#"
+    linkLabel: Read publication →
+    figure: assets/fig-paper-1.svg
+    alt: System figure for DNA sequence alignment paper
+
+  - meta: In preparation · NeurIPS 2026 (CORE A*)
+    title: Privacy Preserving Retrieval Augmented Generation
+    authors: T. S. Nguyen, D. Brackley, N. Trieu, E. M. Kornaropoulos.
+    link: "#"
+    linkLabel: Read publication →
+    figure: assets/fig-paper-2.svg
+    alt: System figure for privacy preserving RAG paper
+
+  - meta: Submitted · USENIX Security 2026 (CORE A*)
+    title: Security Analysis of Sparse Federated LoRA: Information Leakage and Defense via Lightweight Labeled Multiparty Private Set Union
+    authors: T. S. Nguyen, N. Trieu.
+    link: "#"
+    linkLabel: Read publication →
+    figure: assets/fig-paper-3.svg
+    alt: System figure for sparse federated LoRA security analysis paper
